@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download 100 Days at Sea Script](https://img.shields.io/badge/Download%20100%20Days%20at%20Sea%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download 100 Days at Sea Script](https://img.shields.io/badge/Download%20100%20Days%20at%20Sea%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **100 Days at Sea Script** for Roblox — God Mode, Infinite R
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Outpostmabarrier.github.io/macos-fetch/)
 
 </div>
 
